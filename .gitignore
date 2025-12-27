@@ -1,0 +1,9 @@
+docx/*.docx
+**/*pyc
+ingested/*
+scripts/run/retrieval/queries/*.json
+scripts/run/retrieval/results/*
+storage/
+.env
+agents.md
+scripts/run/retrieval/*.txt
